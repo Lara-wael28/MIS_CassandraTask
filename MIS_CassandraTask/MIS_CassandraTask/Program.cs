@@ -31,6 +31,7 @@ namespace MIS_CassandraTask
             // Show final data
             await db.ShowAllData();
 
+            await Task.Delay(5000);
             await db.ShowCoursesByName();
 
             Console.WriteLine("\nAll backend tasks completed.");
